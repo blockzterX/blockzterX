@@ -8,7 +8,19 @@ Currently obsessed with using **AI (Claude Sonnet)** as a co-pilot for engineeri
 
 Passionate about **agile delivery**, observability, compliance (GDPR!), and building tools that actually help teams ship faster without sacrificing security or maintainability.
 
-#### Currently working on...
+### Currently working on...
+
+#### Hoz
+
+`hoz` is a Java/Spring Boot service for IP-connected devices and sensor data. The `ip/` application exposes JWT-protected HTTP APIs for temperature/humidity sensors and Kasa device status and commands, and publishes events and commands through Kafka.
+
+##### Tech stack
+
+- Java 22 and Spring Boot
+- Spring Web and Spring Security with JWT authentication
+- Kafka for sensor data, device status, and device commands
+- Kasa command mapping in `ip/src/main/resources/command_map.json`
+
 
 
 <!--
