@@ -1,4 +1,15 @@
-## Hi there 👋
+### Michael Block
+
+Software Engineer | Java & AI Enthusiast
+
+Building resilient systems at scale since 2003. Skilled in **Java enterprise ecosystems**, containerization (**Docker**, **CI/CD**), and modern architecture patterns from **Spring Boot** to reactive microservices.
+
+Currently obsessed with using **AI (Claude Sonnet)** as a co-pilot for engineering — automating impact analysis, refactoring codebases, generating testable prompts, and accelerating developer velocity.  A believer in clean abstraction: writing reusable logic so the team can focus on solving hard problems instead of repeating boilerplate.
+
+Passionate about **agile delivery**, observability, compliance (GDPR!), and building tools that actually help teams ship faster without sacrificing security or maintainability.
+
+#### Currently working on...
+
 
 <!--
 **blockzterX/blockzterX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
